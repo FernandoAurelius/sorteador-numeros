@@ -50,7 +50,11 @@
             divNumeroSorteado.style = "display: block;"
     }
 
+    function sortearNumeroLocal() {
+        return Math.floor(Math.random() * 100);
+    }
+
     const botao = document.getElementById("botaoSortear");
-    botao.addEventListener("click", sortearNumero);
+    botao.addEventListener("click", sortearNumeroLocal);
 </script>
 </html>
